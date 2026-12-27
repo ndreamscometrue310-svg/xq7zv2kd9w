@@ -1,1 +1,81 @@
-{"message":"ダッシュボード始動したよ。これからリビングに常駐するね。","mode":"normal","projects":[{"ball":"MUSE","group":"副業","name":"セバスチャン","note":"本日のSNSアウトリーチ実施中。フォロワー Threads15・Instagram26・X4","status":"ok"},{"ball":"MUSE","group":"副業","name":"となりの伏線","note":"第17話まで全媒体で公開済み。未使用ストック4話（第18〜21話）","status":"ok"},{"ball":"MUSE","group":"副業","name":"継","note":"場面編 第2話まで公開済み。第3話は公開準備が完了している","status":"ok"},{"ball":"MUSE","group":"本業","name":"社内監査（2027年1月）","note":"2027年1月に実施予定。チェック項目の追加まで承認済みで準備中","status":"ok"},{"ball":"国の公表待ち","group":"本業","name":"令和9年度報酬改定への備え","note":"スコア方式の導入は確定。点数・単位数は2027年2〜3月の改定案・告示待ち","status":"attention"},{"ball":"MUSE","group":"本業","name":"サビ管研修","note":"相談支援従事者研修（さくら2月日程）に確定。申込受付は2027年1月10日開始で段取り済み","status":"ok"},{"ball":"応募者の返信待ち","group":"本業","name":"求人","note":"会社説明1件確定（12月29日（火） 伊藤梨奈さん）。小塩真弓さんは日程の返信待ち","status":"attention"},{"ball":"承認待ち","group":"本業","name":"利用者募集","note":"WAM NETの承認待ち。ジモふく等では男性2室で掲載中","status":"checking"},{"ball":"現場の撮影待ち","group":"本業","name":"ペットショップ集客","note":"GBP投稿用の写真ストックが0枚のため撮影依頼を送信済み","status":"attention"}],"schedule":[{"time":"終日","title":"北村休み"},{"time":"17:30ごろ","title":"成瀬亮さんが迎えに来る"}],"theme":"sf","updated_at":"2026-12-27T16:47:00+09:00"}
+{
+  "message": "ダッシュボード始動したよ。これからリビングに常駐するね。",
+  "mode": "normal",
+  "projects": [
+    {
+      "ball": "MUSE",
+      "group": "副業",
+      "name": "セバスチャン",
+      "note": "本日のSNSアウトリーチ実施中。フォロワー Threads15・Instagram26・X4",
+      "status": "ok"
+    },
+    {
+      "ball": "MUSE",
+      "group": "副業",
+      "name": "となりの伏線",
+      "note": "第17話まで全媒体で公開済み。未使用ストック4話（第18〜21話）",
+      "status": "ok"
+    },
+    {
+      "ball": "MUSE",
+      "group": "副業",
+      "name": "継",
+      "note": "場面編 第2話まで公開済み。第3話は公開準備が完了している",
+      "status": "ok"
+    },
+    {
+      "ball": "MUSE",
+      "group": "本業",
+      "name": "社内監査（2027年1月）",
+      "note": "2027年1月に実施予定。チェック項目の追加まで承認済みで準備中",
+      "status": "ok"
+    },
+    {
+      "ball": "国の公表待ち",
+      "group": "本業",
+      "name": "令和9年度報酬改定への備え",
+      "note": "スコア方式の導入は確定。点数・単位数は2027年2〜3月の改定案・告示待ち",
+      "status": "attention"
+    },
+    {
+      "ball": "MUSE",
+      "group": "本業",
+      "name": "サビ管研修",
+      "note": "相談支援従事者研修（さくら2月日程）に確定。申込は1月10日開始",
+      "status": "ok"
+    },
+    {
+      "ball": "応募者の返信待ち",
+      "group": "本業",
+      "name": "求人",
+      "note": "会社説明1件確定（12月29日（火） 伊藤梨奈さん）。小塩真弓さんは日程の返信待ち",
+      "status": "attention"
+    },
+    {
+      "ball": "承認待ち",
+      "group": "本業",
+      "name": "利用者募集",
+      "note": "WAM NETの承認待ち。ジモふく等では男性2室で掲載中",
+      "status": "checking"
+    },
+    {
+      "ball": "現場の撮影待ち",
+      "group": "本業",
+      "name": "ペットショップ集客",
+      "note": "GBP投稿用の写真ストックが0枚のため撮影依頼を送信済み",
+      "status": "attention"
+    }
+  ],
+  "schedule": [
+    {
+      "time": "終日",
+      "title": "北村休み"
+    },
+    {
+      "time": "17:30ごろ",
+      "title": "成瀬亮さんが迎えに来る"
+    }
+  ],
+  "theme": "sf",
+  "updated_at": "2026-12-27T16:47:00+09:00"
+}
