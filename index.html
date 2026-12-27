@@ -397,9 +397,9 @@
     <button id="wakeBtn" type="button">おはよう</button>
   </div>
 </div>
-<script src="assets-data.js"></script>
+<script>window.__assetReady = fetch("assets-data.json").then(function(r){ return r.json(); }).then(function(d){ window.ASSET_DATA = d; }).catch(function(){});</script>
 <script>
-(function(){
+function __museBoot(){
   "use strict";
   var $ = function(id){ return document.getElementById(id); };
   function A(p){ return (window.ASSET_DATA && window.ASSET_DATA[p]) || p; }
@@ -693,7 +693,8 @@
   pollEvent(); setInterval(pollEvent, 10*1000);
 
   tickClock(); setInterval(tickClock, 1000);
-})();
+}
+window.__assetReady.then(function(){ __museBoot(); });
 </script>
 </body>
 </html>
