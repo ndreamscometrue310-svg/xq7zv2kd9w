@@ -700,15 +700,18 @@ window.__assetReady.then(function(){ __museBoot(); });
 <script>
 window.addEventListener('load', function(){
   setTimeout(function(){
-    var out = [];
-    var st = document.getElementById('stage');
-    out.push('win ' + window.innerWidth + 'x' + window.innerHeight + ' dpr ' + window.devicePixelRatio);
+    var worst = 999, bad = [];
     document.querySelectorAll('.row-note').forEach(function(n, i){
-      out.push('note' + i + ' cw=' + n.clientWidth + ' sw=' + n.scrollWidth + ' ch=' + n.clientHeight + ' sh=' + n.scrollHeight);
+      var d = n.clientHeight - n.scrollHeight;
+      if (d < worst) worst = d;
+      if (n.scrollWidth > n.clientWidth) bad.push('note' + i + ' HW');
     });
+    var out = ['notes worst ch-sh = ' + worst + (bad.length ? ' ' + bad.join(',') : ' no-h-overflow')];
     document.querySelectorAll('.row').forEach(function(r, i){
-      out.push('row' + i + ' cw=' + r.clientWidth + ' sw=' + r.scrollWidth + ' ch=' + r.clientHeight + ' sh=' + r.scrollHeight);
+      out.push('row' + i + ' ch=' + r.clientHeight + ' sh=' + r.scrollHeight + ' cw=' + r.clientWidth + ' sw=' + r.scrollWidth);
     });
+    var rows = document.querySelector('.rows');
+    out.push('rowsEl ch=' + rows.clientHeight + ' sh=' + rows.scrollHeight);
     var d = document.createElement('div');
     d.id = 'diag';
     d.style.cssText = 'position:fixed;left:0;top:0;z-index:9999;background:#000;color:#0f0;font-size:15px;line-height:1.5;padding:10px;white-space:pre;font-family:monospace;';
